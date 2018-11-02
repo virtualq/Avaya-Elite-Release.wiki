@@ -1,2 +1,12 @@
-Welcome to the Avaya-Elite-Release wiki!
-![test](https://github.com/virtualq/Avaya-Elite-Release/blob/master/Docs/imges/VectorChangeVQ.png)
+## Avaya VirtualQ Connector
+
+### Installation and Deployment Guide
+
+
+- Windows Pre-requisites
+- Avaya Pre-requisites
+- Installation Process
+- Configuration
+- AvayaVQ Service
+- Logs Path	
+- Vector Configuration	
