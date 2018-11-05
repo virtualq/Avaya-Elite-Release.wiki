@@ -85,6 +85,9 @@ Configure the XML File
 | sessioncleanupdelay | | - Clean Up delay must be set to 180. <br>- Can be Set to 0 if ipaddress is set to “NA”
 | sessionduration | | - Session Duration must be set to 60.  <br>- Can be Set to 0 if ipaddress is set to “NA”
   
+[AES Configuration Setup](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference#aes-port-unsecureport) tells how above AES configurations can be acquired.  
+   
+  
 ### VDN Configuration
   
 | Parameter | Value | Description | 
@@ -108,9 +111,9 @@ pin | | Leave Blank if not required
 delay | 30 | Interval in seconds after which the CM stats are retrieved 
 reasons | | -Reasons for which the agent will be considered as staffed <br> -Multiple reasons can be provided separated by comma 
   
+[CM Configuration Setup](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference#cm-username--password-details) tells how above AES configurations can be acquired.  
   
-[AES Config Parameter Reference](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference) tells how above AES, VDN and CM configurations can be acquired.  
-
+  
 ### virtualQ Configuration
 
 | Parameter | Value | Description | 
