@@ -111,7 +111,7 @@ pin | | Leave Blank if not required
 delay | 30 | Interval in seconds after which the CM stats are retrieved 
 reasons | | -Reasons for which the agent will be considered as staffed <br> -Multiple reasons can be provided separated by comma 
   
-[CM Configuration Setup](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference#cm-username--password-details) tells how above AES configurations can be acquired.  
+[CM Configuration Setup](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference#cm-username--password-details) tells how above CM configurations can be acquired.  
   
   
 ### virtualQ Configuration
