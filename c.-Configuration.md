@@ -86,7 +86,7 @@ Configure the XML File
 | sessionduration | | - Session Duration must be set to 60.  <br>- Can be Set to 0 if ipaddress is set to “NA”
 
 
-### Virtualqconfiguration
+### virtualQ Configuration
 
 | Parameter | Value | Description | 
 | --- | --- | --- |
