@@ -1,1 +1,56 @@
-.
+Edit the Config.XML file in a Notepad Editor  
+![config](https://github.com/virtualq/Avaya-Elite-Release/blob/master/Docs/imges/wiz3.png)  
+  
+Configure the XML File  
+
+`<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <general>
+    <isMonitorEnabled>true</isMonitorEnabled>    
+    <isUcidEnabled>false</isUcidEnabled>
+    <UseExtAppToWrite>true</UseExtAppToWrite>
+    <path>C:\Program Files (x86)\VirtualQ\Service\</path>
+    <wdelay>200</wdelay>
+    <params>200</params>
+  </general>
+  <aesserver>
+    <ipaddress>10.1.0.133</ipaddress>
+    <unsecureport>4721</unsecureport>
+    <username>avaya</username>
+    <password>avayapassword</password>
+    <switchname>CM</switchname>
+    <switchIpInterface>10.1.0.113</switchIpInterface>
+    <aesprotocolversion>6.3.3</aesprotocolversion>
+    <sessioncleanupdelay>60</sessioncleanupdelay>
+    <sessionduration>300</sessionduration>
+  </aesserver> 
+  <vdns>
+    <vdn>
+      <normalvdn>9850,9851</normalvdn>
+      <highvdn>9889</highvdn>
+      <skill>1</skill>
+      <splitExten>0000</splitExten>     
+      <lineID>3069</lineID>
+      <lineGroup>212</lineGroup>
+      <IsActiveVar>VE</IsActiveVar>
+    </vdn>
+  </vdns>
+  <CM>
+    <ip>10.1.0.113</ip>
+    <user>smstest</user>
+    <password>smstest01</password>
+    <pin></pin>
+    <delay>30</delay>
+    <reasons>ACD,Avail</reasons>
+  </CM>
+  <virtualqconfiguration>
+    <apikey>DSH2XzCCAeu44MhT29xj</apikey>
+    <apibaseaddress>https://api.virtualq.io</apibaseaddress>
+    <enabled>true</enabled>
+    <proxyadd>NA</proxyadd>
+    <proxyport>0</proxyport>
+    <proxyuser></proxyuser>
+    <proxypass></proxypass>
+  </virtualqconfiguration>  
+</configuration>
+`  
