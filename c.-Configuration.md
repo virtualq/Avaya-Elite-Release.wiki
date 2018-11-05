@@ -59,6 +59,13 @@ Configure the XML File
 ```  
 
 
+### General Configuration
+
 | Parameter | Value | Description | 
 | --- | --- | --- |
 | isMonitorEnabled | true\false | - Enable or Disable AES Monitoring to update Queue Events.<br>- AES Server parameters must be configured for this to work.<br>- The High VDN Must also be configured to be monitor the events |
+| isUcidEnabled	| true\false | - Enables the UCID Database Insertion<br>- The UCIDInsert.exe.config must be configured to enable insertion into the Database <br>- isMonitorEnabled needs to be enabled for this parameter to work |
+| UseExtAppToWrite | true\false | - This value must be set to true for the application to update the Activation Variable in the CM <br>- The CM Parameters must be configured to this to work.<br>- The AES Parameters need to be set if AesFlag is set to true in vars.xml |
+| path | %InstallDIr | -This parameter must be set to the path where the Service has been installed <br>- The default value is “C:\Program Files (x86)\VirtualQ\Service” |
+| wdelay | 200 | -Internal Parameters used if UseExtAppToWrite<br>- Changing of this parameter is not recommended unless requested by the Admin |
+| params | 200 | -Internal Parameters used if UseExtAppToWrite<br>- Changing of this parameter is not recommended unless requested by the Admin |
