@@ -54,6 +54,8 @@ Possible Versions
 For Version 7.1 please use 7.0 as the version number  
   
   
+The [CM Configuration](https://github.com/virtualq/Avaya-Elite-Release/wiki/Configuration#cm-configuration) is obtained as following:  
+  
 ### CM Username & Password Details 
 Login to the CM Interface and Create the following user with the following privileges  
   
