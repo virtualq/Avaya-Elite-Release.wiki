@@ -2,7 +2,7 @@
   
 ![highVDN](https://github.com/virtualq/Avaya-Elite-Release/blob/master/Docs/imges/highVDN.png)  
   
-# 1017  
+1017  
   
 Hello, Glad to have you back. The next available agent will be with you momentarily. Thanks for using Virtual Queue  
   
