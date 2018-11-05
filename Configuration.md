@@ -85,6 +85,8 @@ Configure the XML File
 | sessioncleanupdelay | | - Clean Up delay must be set to 180. <br>- Can be Set to 0 if ipaddress is set to “NA”
 | sessionduration | | - Session Duration must be set to 60.  <br>- Can be Set to 0 if ipaddress is set to “NA”
 
+  
+[AES Config Parameter Reference](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference) tells how above AES configurations can be acquired.  
 
 ### virtualQ Configuration
 
