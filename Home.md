@@ -3,8 +3,8 @@
 ### Installation and Deployment Guide
 
 
-- Windows Pre-requisites
-- Avaya Pre-requisites
+- Windows Prerequisites
+- Avaya Prerequisites
 - Installation Process
 - Configuration
 - AvayaVQ Service
