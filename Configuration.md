@@ -84,7 +84,19 @@ Configure the XML File
 | aesprotocolversion | 6.3.3 | - Version of the AES. <br>- Can be Set to blank if ipaddress is set to “NA”
 | sessioncleanupdelay | | - Clean Up delay must be set to 180. <br>- Can be Set to 0 if ipaddress is set to “NA”
 | sessionduration | | - Session Duration must be set to 60.  <br>- Can be Set to 0 if ipaddress is set to “NA”
-
+  
+### VDN Configuration
+  
+| Parameter | Value | Description | 
+| --- | --- | --- |
+| normalvdn | 0000 | <br>- Normal VDN required for Monitoring if IsUcidEnabled is set to true<br>- Multiple VDNs can be given separated by comma | 
+| highvdn | | <br>- High VDN required for monitoring of the call to update VirtualQ when the agent picks up the call |
+| skill | |  Skill of the queue for which the stats need to be collected<br>- This value is required and needs the CM Parameters to be configured |
+| splitExten | 0000 | <br>- Not Required anymore |
+| lineID | |  VirtualQ LineID that corresponds to the skill |
+| lineGroup | |  VirtualQ  LineGroup that corresponds to the skill | 
+| IsActiveVar | |  Variable to Set the ISActive on the CM against the skill. <br>- Write permissions are required on CM for this option to work |
+  
   
 [AES Config Parameter Reference](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference) tells how above AES configurations can be acquired.  
 
