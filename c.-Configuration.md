@@ -5,7 +5,7 @@ Edit the Config.XML file in a Notepad Editor
 Configure the XML File  
   
 
-...  
+```  
 
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
@@ -58,4 +58,4 @@ Configure the XML File
   </CM>
 </configuration>
 
-...  
+```  
