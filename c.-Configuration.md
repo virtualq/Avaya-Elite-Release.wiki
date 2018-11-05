@@ -74,9 +74,9 @@ Configure the XML File
 ### AES Server 
 
 | Parameter | Value | Description | 
-| --- | --- | --- |		
-| ipaddress	x.x.x.x | -IP Address of the AES. (Virtual IP Address in case of HA ). <br>- Set the Value to "NA" if isMonitorEnabled is set to false & AesFlag is set to false in vars.xml
-| unsecureport	4721 | -AES Port (Non Secured). <br>- Can be Set to blank if ipaddress is set to “NA”
+| --- | --- | --- |
+| ipaddress | x.x.x.x | -IP Address of the AES. (Virtual IP Address in case of HA ). <br>- Set the Value to "NA" if isMonitorEnabled is set to false & AesFlag is set to false in vars.xml
+| unsecureport | 4721 | -AES Port (Non Secured). <br>- Can be Set to blank if ipaddress is set to “NA”
 | username | | - Username of the CT User. <br>- Can be Set to blank if ipaddress is set to “NA”
 | password | | -Password of the CT Password. <br>- Can be Set to blank if ipaddress is set to “NA”
 | switchname | | -CM Switch Name configured in AES. <br>- Can be Set to blank if ipaddress is set to “NA”
@@ -84,3 +84,4 @@ Configure the XML File
 | aesprotocolversion | 6.3.3 | -Version of the AES. <br>- Can be Set to blank if ipaddress is set to “NA”
 | sessioncleanupdelay | | -Clean Up delay must be set to 180. <br>- Can be Set to 0 if ipaddress is set to “NA”
 | sessionduration | | - Session Duration must be set to 60.  <br>- Can be Set to 0 if ipaddress is set to “NA”
+
