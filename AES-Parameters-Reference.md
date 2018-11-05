@@ -63,7 +63,7 @@ Login to the CM Interface and Create the following user with the following privi
 ### Variable Configuration:
 Edit the Vars.xml for configuring the Variables  
 
-```
+```xml
 <sec_prefix>https://</sec_prefix>
 <AesFlag>true</AesFlag>
 ```
@@ -73,7 +73,7 @@ Edit the Vars.xml for configuring the Variables
 If AesFlag is set to true then the Application will use SMS Webservice from AES to update the variables and the Variable Assignments and position will be required  
 Multiple tags can be used for all the variables in the VDN Tag list  
 
-```
+```xml
 <VE>
     <assignment>Assignment_3</assignment>
     <position>73</position>    
