@@ -71,7 +71,7 @@ Configure the XML File
 | params | 200 | -Internal Parameters used if UseExtAppToWrite<br>- Changing of this parameter is not recommended unless requested by the Admin |
 
 
-### AES Server 
+### AES Server Configuration
 
 | Parameter | Value | Description | 
 | --- | --- | --- |
@@ -85,3 +85,15 @@ Configure the XML File
 | sessioncleanupdelay | | -Clean Up delay must be set to 180. <br>- Can be Set to 0 if ipaddress is set to “NA”
 | sessionduration | | - Session Duration must be set to 60.  <br>- Can be Set to 0 if ipaddress is set to “NA”
 
+
+### Virtualqconfiguration
+
+| Parameter | Value | Description | 
+| --- | --- | --- |
+apikey | | Key provided by VirtualQ Dashboard Interface
+apibaseaddress | | https://api.virtualq.io
+enabled | true\false | Needs to be set to true
+proxyadd | NA | - Give the proxy Value if proxy is required <br>- NA if not required 
+proxyport | 0 | Proxy Port- 0 if not required
+proxyuser | | Proxy Port
+proxypass | | Proxy Password
