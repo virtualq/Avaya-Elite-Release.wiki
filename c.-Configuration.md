@@ -6,7 +6,6 @@ Configure the XML File
   
 
 ```  
-
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <general>
@@ -57,5 +56,4 @@ Configure the XML File
     <reasons>ACD,Avail</reasons>
   </CM>
 </configuration>
-
 ```  
