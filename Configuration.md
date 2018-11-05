@@ -98,7 +98,18 @@ Configure the XML File
 | IsActiveVar | |  - Variable to Set the ISActive on the CM against the skill. <br>- Write permissions are required on CM for this option to work |
   
   
-[AES Config Parameter Reference](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference) tells how above AES configurations can be acquired.  
+### CM Configuration
+| Parameter | Value | Description | 
+| --- | --- | --- |
+ip | x.x.x.x | IP Address of the CM 
+user | | - CM Username with right to run monitor bcms, status and list commands.<br> -Write permissions will be required
+password | | CM Password
+pin | | Leave Blank if not required 
+delay | 30 | Interval in seconds after which the CM stats are retrieved 
+reasons | | -Reasons for which the agent will be considered as staffed <br> -Multiple reasons can be provided separated by comma 
+  
+  
+[AES Config Parameter Reference](https://github.com/virtualq/Avaya-Elite-Release/wiki/AES-Parameters-Reference) tells how above AES, VDN and CM configurations can be acquired.  
 
 ### virtualQ Configuration
 
