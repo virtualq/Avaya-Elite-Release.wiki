@@ -57,3 +57,8 @@ Configure the XML File
   </CM>
 </configuration>
 ```  
+
+
+| Parameter | Value | Description | 
+| --- | --- | --- |
+| isMonitorEnabled | true\false	| - Enable or Disable AES Monitoring to update Queue Events. - AES Server parameters must be configured for this to work. - The High VDN Must also be configured to be monitor the events 
