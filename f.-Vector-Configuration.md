@@ -20,3 +20,6 @@ We are sorry, but all lines are currently busy, If you would like to use our spe
 [english-offer-callback.m4a](https://github.com/virtualq/Avaya-Elite-Release/blob/master/Docs/audio/english-offer-callback-LowVDN.m4a)  
   
 
+### Call Volume Parameter In CM
+  
+![callVolume](https://github.com/virtualq/Avaya-Elite-Release/blob/master/Docs/imges/callVolume.png)
