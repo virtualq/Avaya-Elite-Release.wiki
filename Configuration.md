@@ -90,9 +90,9 @@ Configure the XML File
 | Parameter | Value | Description | 
 | --- | --- | --- |
 | normalvdn | 0000 | - Normal VDN required for Monitoring if IsUcidEnabled is set to true<br>- Multiple VDNs can be given separated by comma | 
-| highvdn | | - High VDN required for monitoring of the call to update VirtualQ when the agent picks up the call |
+| highvdn | | High VDN required for monitoring of the call to update VirtualQ when the agent picks up the call |
 | skill | |  - Skill of the queue for which the stats need to be collected<br>- This value is required and needs the CM Parameters to be configured |
-| splitExten | 0000 | - Not Required anymore |
+| splitExten | 0000 | Not Required anymore |
 | lineID | |  VirtualQ LineID that corresponds to the skill |
 | lineGroup | |  VirtualQ  LineGroup that corresponds to the skill | 
 | IsActiveVar | |  - Variable to Set the ISActive on the CM against the skill. <br>- Write permissions are required on CM for this option to work |
