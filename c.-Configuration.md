@@ -37,14 +37,14 @@ Configure the XML File
       <lineGroup>212</lineGroup>
       <IsActiveVar>VE</IsActiveVar>
       <virtualqconfiguration>
-  <apikey>DSH2XzCCAeu44MhT29xj</apikey>
-  <apibaseaddress>https://api.virtualq.io</apibaseaddress>
-  <enabled>true</enabled>
-  <proxyadd>NA</proxyadd>
-  <proxyport>0</proxyport>
-  <proxyuser></proxyuser>
-  <proxypass></proxypass>
-</virtualqconfiguration>  
+		  <apikey>DSH2XzCCAeu44MhT29xj</apikey>
+		  <apibaseaddress>https://api.virtualq.io</apibaseaddress>
+		  <enabled>true</enabled>
+		  <proxyadd>NA</proxyadd>
+		  <proxyport>0</proxyport>
+		  <proxyuser></proxyuser>
+		  <proxypass></proxypass>
+	  </virtualqconfiguration>  
     </vdn>
   </vdns>
   <CM>
